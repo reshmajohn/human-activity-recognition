@@ -1,0 +1,30 @@
+# Core data handling
+numpy
+pandas
+
+# Visualisation
+matplotlib
+seaborn
+altair
+
+# Machine learning
+scikit-learn
+
+# Deep learning
+tensorflow
+keras
+
+# Graph neural networks (used in loc-and-encoding)
+torch
+networkx
+scipy
+
+# Experiment tracking (used in loc-and-encoding)
+comet_ml
+
+# HTML to image export (used in dataset analysis)
+html2image
+
+# Notebook support
+ipython
+jupyter
